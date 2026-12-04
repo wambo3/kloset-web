@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Kloset">
+  <rect width="512" height="512" rx="116" fill="#000000" />
+  <!-- Smooth geometric hanger hook + neck -->
+  <path
+    d="M224 186a32 32 0 1 1 56 21c-9 9-24 14-24 28v13"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="26"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Crisp minimalist hanger shoulders & bar -->
+  <path
+    d="M256 248 118 338c-13 8-7 28 8 28h260c15 0 21-20 8-28L256 248Z"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="26"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Signature Kloset terracotta dot -->
+  <circle cx="386" cy="128" r="28" fill="#D9381E" />
+</svg>
